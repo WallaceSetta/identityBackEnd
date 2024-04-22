@@ -1,0 +1,26 @@
+{
+    "name": "gestaoUsuario",
+    "version": "1.0.0",
+    "description": "Backend",
+    "main": "index.js",
+    "scripts": {
+        "start": "nodemon index.js",
+        "dev": "nodemon --inspect index.js"
+    },
+    "author": "Rafael Henrique",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^1.6.8",
+        "cors": "^2.8.5",
+        "dotenv": "^8.2.0",
+        "express": "^4.19.2",
+        "helmet": "^4.4.1",
+        "jsonwebtoken": "^9.0.2",
+        "moment": "^2.29.1",
+        "morgan": "^1.10.0",
+        "mssql": "^10.0.2",
+        "nodemon": "^3.1.0",
+        "pg": "^8.4.1",
+        "yup": "^0.29.3"
+    }
+}
